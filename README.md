@@ -1,2 +1,2 @@
-# Jogo-das-Moedas
-Jogo desenvolvido com arquitetura desacoplada, separação de responsabilidades e diferentes opções de entrada e renderização.
+# Sistema-Estoque-Java
+Aplicação de gerenciamento de produtos com leitura e gravação de arquivos CSV e JSON, utilizando uma interface para permitir diferentes formatos de armazenamento.
